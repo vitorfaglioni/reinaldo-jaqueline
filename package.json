@@ -13,7 +13,7 @@
     "@astrojs/check": "^0.5.10",
     "@astrojs/mdx": "^2.2.2",
     "@astrojs/rss": "^4.0.5",
-    "@astrojs/sitemap": "^3.1.2",
+    "@astrojs/sitemap": "3.1.6",
     "@fontsource-variable/lexend": "^5.1.1",
     "fast-xml-parser": "^5.12.2",
     "typescript": "^5.4.3"
